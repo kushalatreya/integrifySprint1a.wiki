@@ -84,4 +84,4 @@ We also got Assignment 2, which is a mockup, and we have to duplicate it exactly
 
 ![projectImage](https://github.com/kushalatreya/integrifySprint1a/blob/master/assignment2/templateImage/React-assignment-01.jpg)
 
-We have weekend and we have to make this by Tuesday, later we can have touch-up.
+We have weekend and we have to make this by next-week, later we can have touch-up.
