@@ -76,12 +76,3 @@ div {
     <link rel=“stylesheet”             href=“https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css“>
 ***Note: No downloading or installation is required!
 
-**Week 1: Day 5:**
-***
-Today we had *scrum meeting* at 10am, After that we worked on our on-going project, based on HTML and CSS.
-We also got Assignment 2, which is a mockup, and we have to duplicate it exactly while using only HTML and CSS, no Bootstraps or JS. 
-
-
-![projectImage](https://github.com/kushalatreya/integrifySprint1a/blob/master/assignment2/templateImage/React-assignment-01.jpg)
-
-We have weekend and we have to make this by next-week, later we can have touch-up.
