@@ -39,7 +39,7 @@ Input type is used to validate the form, The <input type=“number”> defines a
 - Symantec Coding, H1 is symentec as it takes all the line.
 
 
-**Week 1: Day 3-4:**
+**Week 1: Day 4-5:**
 ***
 We learned about CSS and covered a lot about how to implement CSS into HTML and beautify the page,
 Following with CSS color, background and class and id, how to specify exact id to style the whole container or <div> to how to marginalize border and use padding.
