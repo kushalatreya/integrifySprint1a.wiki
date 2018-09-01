@@ -136,3 +136,13 @@ Assignment 1 of this week looks like this,
 After this we are learning more about JavaScript and immediately getting next assignment or project.
 
 ![](https://github.com/kushalatreya/integrifySprint1a/blob/master/ImageAssets/screencapture-docs-google-document-d-1atpHBUA6z88wGaFOeOqTiKvRIfKxT3CJXKIIAlLmPWE-edit-2018-08-29-10_04_30.png)
+
+
+### week5 Day 4-5:
+
+***
+The Assignment is in Google-Docs, Supervisor is upating it time and again, so I am keeping track of it.
+
+We were given two books to study, * Eloquent Javascript * You Don't Know JS: Up & Going
+
+I am also studying chapeters from that book.
