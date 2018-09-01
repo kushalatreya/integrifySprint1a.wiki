@@ -71,9 +71,7 @@ I think was all :slightly_smiling_face:
 ### week5 Day 3:
 
 ***
-Studysync  - August 28th
-
-In today’s lesson, we started with Logic operators and Conditional statements:  `If, Else If, Switch.`
+Today, we started with Logic operators and Conditional statements:  `If, Else If, Switch.`
 
 `Equality operators`
 If two numbers are equal, using the equality operator on them will result in true, and if they are not equal, it will result in false.
